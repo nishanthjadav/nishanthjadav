@@ -4,15 +4,15 @@
 
 Junior @ Villanova University, double majoring in Computer Science + Math.
 
-### Current Roles
+### Currently
 
 - **Member of Technical Staff, Intern** @ [Abridge](https://www.linkedin.com/company/abridgehq/)
-
-### Other Roles
 - [SAR CNN](https://www.mathworks.com/help/radar/ug/sar-target-classification-using-deep-learning.html) Research @ Villanova
-- Villanova Club Badminton President
-- Prev. SWE Intern @ [SAP](https://www.linkedin.com/company/sap/)
-- Prev. SWE Intern @ [Frigate](https://www.linkedin.com/company/frigateglobal/)
+- President, Villanova Club Badminton
+
+### Previously
+- SWE Intern @ [SAP](https://www.linkedin.com/company/sap/)
+- SWE Intern @ [Frigate](https://www.linkedin.com/company/frigateglobal/)
 
 ---
 
