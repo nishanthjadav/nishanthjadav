@@ -13,6 +13,3 @@ Junior @ Villanova University, double majoring in Computer Science + Math.
 - SWE Intern @ [SAP](https://www.linkedin.com/company/sap/)
 - SWE Intern @ [Frigate](https://www.linkedin.com/company/frigateglobal/)
 
-## Connect With Me
-- **Email:** nishanthjadav@gmail.com
-- **LinkedIn:** [Nishanth Jadav](https://www.linkedin.com/in/nishanthjadav/)
